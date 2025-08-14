@@ -1,0 +1,546 @@
+/* Google Fonts Import */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+/* Task 10: CSS Styling - General and Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    scroll-behavior: smooth;
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --bg-color: #1f242d;
+    --second-bg-color: #323946;
+    --text-color: #fff;
+    --main-color: #0ef;
+}
+
+html {
+    font-size: 62.5%; /* Makes rem sizing easier */
+    overflow-x: hidden;
+}
+
+body {
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+section {
+    min-height: 100vh;
+    padding: 10rem 9% 2rem;
+}
+
+.section-heading {
+    text-align: center;
+    font-size: 4.5rem;
+    margin-bottom: 3rem;
+}
+
+.section-heading span {
+    color: var(--main-color);
+}
+
+.btn {
+    display: inline-block;
+    padding: 1rem 2.8rem;
+    background: var(--main-color);
+    border-radius: 4rem;
+    box-shadow: 0 0 1rem var(--main-color);
+    font-size: 1.6rem;
+    color: var(--second-bg-color);
+    letter-spacing: .1rem;
+    font-weight: 600;
+    transition: .5s ease;
+}
+
+.btn:hover {
+    box-shadow: none;
+}
+
+/* Task 2 & 10: Header Styling */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 2rem 9%;
+    background: var(--bg-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    border-bottom: 1px solid transparent;
+    transition: .3s;
+}
+
+header.sticky {
+    border-bottom: 1px solid var(--second-bg-color);
+}
+
+.logo {
+    font-size: 2.5rem;
+    color: var(--text-color);
+    font-weight: 600;
+    cursor: default;
+}
+
+.navbar a {
+    font-size: 1.7rem;
+    color: var(--text-color);
+    margin-left: 4rem;
+    transition: .3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: var(--main-color);
+}
+
+.day-night-toggle {
+    font-size: 2.4rem;
+    color: var(--text-color);
+    cursor: pointer;
+}
+
+/* Task 3 & 10: Home Section Styling */
+#home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.home-content h3 {
+    font-size: 3.2rem;
+    font-weight: 700;
+}
+
+.home-content h1 {
+    font-size: 5.6rem;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: -0.3rem 0;
+}
+
+.home-content p {
+    font-size: 1.6rem;
+    margin: 2rem 0 3rem;
+}
+
+.social-icons a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 4rem;
+    height: 4rem;
+    background: transparent;
+    border: .2rem solid var(--main-color);
+    border-radius: 50%;
+    font-size: 2rem;
+    color: var(--main-color);
+    margin: 3rem 1.5rem 3rem 0;
+    transition: .5s ease;
+}
+
+.social-icons a:hover {
+    background: var(--main-color);
+    color: var(--second-bg-color);
+    box-shadow: 0 0 1rem var(--main-color);
+}
+
+.home-image img {
+    width: 35vw;
+    border-radius: 50%;
+    box-shadow: 0 0 2rem var(--main-color), 0 0 4rem var(--main-color);
+    animation: floatImage 4s ease-in-out infinite; /* Task 3: Animation */
+}
+
+@keyframes floatImage {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-2.4rem);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* Task 4 & 10: About Section Styling */
+#about {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem;
+    background: var(--second-bg-color);
+}
+
+.about-image img {
+    width: 35vw;
+    border-radius: 1rem;
+}
+
+.about-content h3 {
+    font-size: 2.6rem;
+}
+
+.about-content p {
+    font-size: 1.6rem;
+    margin: 2rem 0 3rem;
+}
+
+/* Task 5 & 10: Skills Section Styling */
+#skills {
+    background: var(--bg-color);
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 5rem;
+}
+
+.technical-skills, .professional-skills {
+    flex: 1 1 45rem;
+}
+
+.technical-skills h3, .professional-skills h3 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.skill {
+    margin-bottom: 1.5rem;
+}
+
+.skill-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.6rem;
+    margin-bottom: 0.5rem;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 1rem;
+    background-color: var(--second-bg-color);
+    border-radius: 0.5rem;
+}
+
+.progress-bar span {
+    display: block;
+    height: 100%;
+    background-color: var(--main-color);
+    border-radius: 0.5rem;
+}
+
+.skill-circle-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 2rem;
+    justify-items: center;
+}
+
+.skill-circle {
+    text-align: center;
+}
+
+.skill-circle .circle {
+    position: relative;
+    width: 15rem;
+    height: 15rem;
+    border-radius: 50%;
+    background: conic-gradient(var(--main-color) calc(var(--progress) * 3.6deg), var(--second-bg-color) 0deg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.skill-circle .circle::before {
+    content: '';
+    position: absolute;
+    width: 13rem;
+    height: 13rem;
+    background: var(--bg-color);
+    border-radius: 50%;
+}
+
+.inner-circle {
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: var(--text-color);
+    z-index: 1;
+}
+
+.skill-circle p {
+    font-size: 1.6rem;
+}
+
+
+/* Task 6 & 10: Certifications Section Styling */
+#certifications {
+    background: var(--second-bg-color);
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr));
+    gap: 2rem;
+}
+
+.service-card {
+    background: var(--bg-color);
+    padding: 3rem;
+    border-radius: 2rem;
+    text-align: center;
+    border: .2rem solid var(--bg-color);
+    transition: .5s ease;
+}
+
+.service-card:hover {
+    border-color: var(--main-color);
+    transform: translateY(-1rem);
+    box-shadow: 0 0 1.5rem rgba(0, 239, 255, 0.6);
+}
+
+.service-card i {
+    font-size: 7rem;
+    color: var(--main-color);
+}
+
+.service-card h3 {
+    font-size: 2.6rem;
+    margin: 1rem 0 1rem;
+}
+
+.service-card p {
+    font-size: 1.6rem;
+    margin-bottom: 2rem;
+}
+
+/* Task 7 & 10: Project Section Styling */
+#projects {
+    background: var(--bg-color);
+}
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 2.5rem;
+}
+
+.project-card {
+    position: relative;
+    border-radius: 2rem;
+    overflow: hidden;
+    display: flex;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.5);
+}
+
+.project-card img {
+    width: 100%;
+    transition: .5s ease;
+}
+
+.project-card:hover img {
+    transform: scale(1.1);
+}
+
+.project-layer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(0,0,0,.1), var(--main-color));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 0 4rem;
+    transform: translateY(100%);
+    transition: .5s ease;
+}
+
+.project-card:hover .project-layer {
+    transform: translateY(0);
+}
+
+.project-layer h4 {
+    font-size: 3rem;
+}
+
+.project-layer p {
+    font-size: 1.6rem;
+    margin: .3rem 0 1rem;
+}
+
+.project-layer a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 5rem;
+    height: 5rem;
+    background: var(--text-color);
+    border-radius: 50%;
+}
+
+.project-layer a i {
+    font-size: 2rem;
+    color: var(--second-bg-color);
+}
+
+/* Task 8 & 10: Contact Section Styling */
+#contact {
+    background: var(--second-bg-color);
+}
+
+#contact form {
+    max-width: 70rem;
+    margin: 1rem auto;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+#contact form .input-box {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+#contact form .input-box input,
+#contact form textarea {
+    width: 100%;
+    padding: 1.5rem;
+    font-size: 1.6rem;
+    color: var(--text-color);
+    background: var(--bg-color);
+    border-radius: .8rem;
+    margin: .7rem 0;
+}
+
+#contact form .input-box input {
+    width: 49%;
+}
+
+#contact form textarea {
+    resize: none;
+}
+
+#contact form .btn {
+    margin-top: 2rem;
+    cursor: pointer;
+}
+
+/* Task 9 & 10: Footer Styling */
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 2rem 9%;
+    background: var(--bg-color);
+}
+
+.footer-text p {
+    font-size: 1.6rem;
+}
+
+.footer-icon-top a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: .8rem;
+    background: var(--main-color);
+    border-radius: .8rem;
+    transition: .5s ease;
+    margin-left: 1rem;
+}
+
+.footer-icon-top a:hover {
+    box-shadow: 0 0 1rem var(--main-color);
+}
+
+.footer-icon-top a i {
+    font-size: 2.4rem;
+    color: var(--second-bg-color);
+}
+
+/* Task 11: Responsive Design */
+
+/* For iPad Mini (and other tablets) */
+@media (max-width: 991px) {
+    header {
+        padding: 2rem 3%;
+    }
+    section {
+        padding: 10rem 3% 2rem;
+    }
+    footer {
+        padding: 2rem 3%;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        display: none; /* Simple hiding for now. JS would be needed for a hamburger menu. */
+    }
+    #home {
+        flex-direction: column;
+        text-align: center;
+    }
+    .home-content h3 {
+        font-size: 2.6rem;
+    }
+    .home-content h1 {
+        font-size: 5rem;
+    }
+    .home-image img {
+        width: 70vw;
+        margin-top: 4rem;
+    }
+    #about {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+    .about-image img {
+        width: 70vw;
+        margin-top: 4rem;
+    }
+}
+
+/* For Samsung Galaxy S8+ (and other mobile phones) */
+@media (max-width: 450px) {
+    html {
+        font-size: 50%;
+    }
+    #contact form .input-box input {
+        width: 100%;
+    }
+}
+
+@media (max-width: 365px) {
+    .home-image img {
+        width: 90vw;
+    }
+    .about-image img {
+        width: 90vw;
+    }
+    footer {
+        flex-direction: column-reverse;
+    }
+    .footer-text {
+        margin-top: 1rem;
+        text-align: center;
+    }
+}

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Task 1: Basic HTML Structure -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahzam Khan - Portfolio</title>
+    
+    <!-- Link to the CSS file -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Link to Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" xintegrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <!-- Task 2: Header Section -->
+    <header class="header">
+        <!-- Logo -->
+        <a href="#" class="logo">Ahzam Khan</a>
+        
+        <!-- Navigation Links -->
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#services">Services</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        
+        <!-- Static Day/Night Toggle -->
+        <div class="day-night-toggle">
+            <i class="fa-solid fa-moon"></i>
+        </div>
+    </header>
+
+    <!-- Task 3: Home Section -->
+    <section id="home">
+        <div class="home-content">
+            <!-- Heading and Intro Text -->
+            <h3>Hello, It's Me</h3>
+            <h1>Ahzam Khan</h1>
+            <p>A Full-Stack Developer specializing in building scalable, user-centric digital products.</p>
+            <!-- Social Icons (Minimum 4) -->
+            <div class="social-icons">
+                <a href="https://linkedin.com/in/ahzam-khan001/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://github.com/ahzamcodes" target="_blank"><i class="fa-brands fa-github"></i></a>
+                <a href="https://x.com/AhzammKhannn" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://www.instagram.com/ahzammkhan/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <!-- Download Resume Button -->
+            <a href="https://drive.google.com/file/d/1XM3bo9yDls7vhRnru72jmxxnAg_4hjGg/view?usp=sharing" target="_blank" class="btn">Download Resume</a>
+        </div>
+        <!-- Profile Image with Animation -->
+        <div class="home-image">
+            <img src="https://placehold.co/400x400/0ef/1f242d?text=Ahzam+Khan" alt="Ahzam Khan">
+        </div>
+    </section>
+
+    <!-- Task 4: About Section -->
+    <section id="about">
+        <div class="about-image">
+            <img src="images/my-photo.jpg" alt="A photo of Ahzam Khan">
+        </div>
+        <div class="about-content">
+            <h2 class="section-heading">About <span>Me</span></h2>
+            <h3>Full-Stack Developer & Graphics Specialist</h3>
+            <p>I am a Computer Science graduate with hands-on experience in full-stack web applications, graphics, and game development. From developing responsive web apps with React and Node.js at Coding Mirchi to building AI-driven NPCs at IBM, I thrive on solving complex problems and delivering high-quality, scalable solutions.</p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+    </section>
+
+    <!-- Task 5: Skills Section -->
+    <section id="skills">
+        <h2 class="section-heading">My <span>Skills</span></h2>
+        <div class="skills-container">
+            <!-- Linear Progress Bars -->
+            <div class="technical-skills">
+                <h3>Technical Skills</h3>
+                <div class="skill">
+                    <div class="skill-info"><span>React.js</span><span>95%</span></div>
+                    <div class="progress-bar"><span style="width: 95%;"></span></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-info"><span>Node.js / Express.js</span><span>85%</span></div>
+                    <div class="progress-bar"><span style="width: 85%;"></span></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-info"><span>Tailwind CSS / Framer Motion</span><span>90%</span></div>
+                    <div class="progress-bar"><span style="width: 90%;"></span></div>
+                </div>
+                 <div class="skill">
+                    <div class="skill-info"><span>PostgreSQL / MongoDB</span><span>80%</span></div>
+                    <div class="progress-bar"><span style="width: 80%;"></span></div>
+                </div>
+            </div>
+            <!-- Circular Progress Indicators -->
+            <div class="professional-skills">
+                <h3>Professional Skills</h3>
+                <div class="skill-circle-container">
+                    <div class="skill-circle">
+                        <div class="circle" style="--progress: 90;">
+                            <div class="inner-circle">90%</div>
+                        </div>
+                        <p>Problem Solving</p>
+                    </div>
+                    <div class="skill-circle">
+                        <div class="circle" style="--progress: 85;">
+                            <div class="inner-circle">85%</div>
+                        </div>
+                        <p>Team Work</p>
+                    </div>
+                    <div class="skill-circle">
+                         <div class="circle" style="--progress: 95;">
+                            <div class="inner-circle">95%</div>
+                        </div>
+                        <p>Creativity</p>
+                    </div>
+                    <div class="skill-circle">
+                         <div class="circle" style="--progress: 80;">
+                            <div class="inner-circle">80%</div>
+                        </div>
+                        <p>Communication</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Task 6: Services Section (formerly Certifications) -->
+    <section id="services">
+        <h2 class="section-heading">Our <span>Services</span></h2>
+        <div class="services-container">
+            <!-- Service Card 1 -->
+            <div class="service-card">
+                <i class="fa-solid fa-code"></i>
+                <h3>Frontend Development</h3>
+                <p>Building responsive and dynamic user interfaces with modern frameworks like React.js and animations with Framer Motion.</p>
+                <!-- Button opens a link directly, no event listener used -->
+                <a href="https://drive.google.com/file/d/1nYuLRrmgRCqNqvWPnJ-Hxafaj5BoFfIs/view?usp=sharing" target="_blank" class="btn">View Certificate</a>
+            </div>
+            <!-- Service Card 2 -->
+            <div class="service-card">
+                <i class="fa-solid fa-server"></i>
+                <h3>Backend Development</h3>
+                <p>Designing and implementing RESTful APIs with Node.js and managing databases with SQL and NoSQL technologies.</p>
+                 <a href="" target="_blank" class="btn">View Certificate</a>
+            </div>
+            <!-- Service Card 3 -->
+            <div class="service-card">
+                <i class="fa-solid fa-gamepad"></i>
+                <h3>Game & Graphics Dev</h3>
+                <p>Creating interactive experiences with Unity and C#, including AR applications and AI-driven character logic.</p>
+                 <a href="https://drive.google.com/file/d/1snOcDE_sSmzdgVmgU2IyHGMg7sCgMm9s/view?usp=drivesdk" target="_blank" class="btn">View Certificate</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Task 7: Project Section -->
+    <section id="projects">
+        <h2 class="section-heading">Latest <span>Projects</span></h2>
+        <div class="projects-container">
+            <!-- Project Card 1 -->
+            <div class="project-card">
+                <img src="https://placehold.co/600x400/323946/ffffff?text=EventHub" alt="EventHub Project">
+                <div class="project-layer">
+                    <h4>EventHub Platform</h4>
+                    <p>A full-stack event management platform with ticket booking and real-time event discovery.</p>
+                    <a href="https://github.com/Ahzamcodes/EventHub" target="_blank"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <!-- Project Card 2 -->
+            <div class="project-card">
+                <img src="https://placehold.co/600x400/323946/ffffff?text=Dropbox+Clone" alt="Dropbox Clone Project">
+                 <div class="project-layer">
+                    <h4>Dropbox UI Clone</h4>
+                    <p>A pixel-perfect, responsive clone of the Dropbox homepage with Framer Motion animations.</p>
+                    <a href="https://dropbox-clone-main.vercel.app/" target="_blank"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <!-- Project Card 3 -->
+            <div class="project-card">
+                <img src="https://placehold.co/600x400/323946/ffffff?text=Stock+Tracker" alt="Stock Market Tracker">
+                 <div class="project-layer">
+                    <h4>Stock Market Tracker</h4>
+                    <p>Real-time stock tracking dashboard with live data, WebSockets, and data visualization.</p>
+                    <a href="https://github.com/Ahzamcodes/stock-market-tracker" target="_blank"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <!-- Project Card 4 -->
+            <div class="project-card">
+                <img src="https://placehold.co/600x400/323946/ffffff?text=Jordan+AR+App" alt="Jordan AR App">
+                 <div class="project-layer">
+                    <h4>Jordan's AR App</h4>
+                    <p>Android AR app to scan Nike shoe boxes and display interactive 3D models in real-time.</p>
+                    <a href="https://drive.google.com/file/d/1i8Jhcrqf0gZseFwvd2tzDKfzWD5rc9ae/view?usp=sharing" target="_blank"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <!-- Project Card 5 -->
+            <div class="project-card">
+                <img src="https://placehold.co/600x400/323946/ffffff?text=Java+Tools" alt="Java Tools">
+                 <div class="project-layer">
+                    <h4>Secure Java Tools</h4>
+                    <p>Backend logic for Java tools featuring secure authentication with JWT and encryption.</p>
+                    <a href="#" target="_blank"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div>
+            <!-- Project Card 6 -->
+            <div class="project-card">
+                <img src="https://placehold.co/600x400/323946/ffffff?text=AI+NPCs" alt="AI NPCs in Unity">
+                 <div class="project-layer">
+                    <h4>AI-Driven NPCs</h4>
+                    <p>Developed AI-driven NPCs in Unity, writing modular scripts and exploring runtime logic security.</p>
+                    <a href="https://drive.google.com/file/d/1IQmqH2MJuBtMYwkJxKDyv_Fby4rpgJWT/view?usp=sharing" target="_blank"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Task 8: Contact Section -->
+    <section id="contact">
+        <h2 class="section-heading">Contact <span>Me!</span></h2>
+        <form action="#">
+            <div class="input-box">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+            </div>
+            <div class="input-box">
+                <input type="text" placeholder="Mobile Number">
+                <input type="text" placeholder="Email Subject">
+            </div>
+            <textarea name="" id="" cols="30" rows="10" placeholder="Your Message" required></textarea>
+            <input type="submit" value="Send Message" class="btn">
+        </form>
+    </section>
+
+    <!-- Task 9: Footer -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2024 by Ahzam Khan | All Rights Reserved.</p>
+        </div>
+        <!-- Call and Email Buttons -->
+        <div class="footer-buttons">
+            <a href="tel:+919721274849" class="btn footer-btn">Call Me</a>
+            <a href="mailto:ahzamyt@gmail.com" class="btn footer-btn">Email Me</a>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT FOR INTERACTIVITY -->
+    <script>
+        // --- Active Link on Scroll ---
+        let sections = document.querySelectorAll('section');
+        let navLinks = document.querySelectorAll('header nav a');
+
+        window.onscroll = () => {
+            sections.forEach(sec => {
+                let top = window.scrollY;
+                let offset = sec.offsetTop - 150;
+                let height = sec.offsetHeight;
+                let id = sec.getAttribute('id');
+
+                if (top >= offset && top < offset + height) {
+                    navLinks.forEach(links => {
+                        links.classList.remove('active');
+                        document.querySelector('header nav a[href*=' + id + ']').classList.add('active');
+                    });
+                }
+            });
+
+            // --- Sticky Header ---
+            let header = document.querySelector('.header');
+            header.classList.toggle('sticky', window.scrollY > 100);
+        };
+
+        // --- Theme Toggle ---
+        let dayNight = document.querySelector(".day-night-toggle");
+        dayNight.addEventListener("click", () => {
+            dayNight.querySelector("i").classList.toggle("fa-sun");
+            dayNight.querySelector("i").classList.toggle("fa-moon");
+            document.body.classList.toggle("light-theme");
+        });
+    </script>
+
+</body>
+</html>
